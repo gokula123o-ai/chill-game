@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alpine Explorer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="hud">
+    <h1>Alpine Explorer</h1>
+    <p>Altitude <b id="alt">0</b> m</p>
+    <p>Summit flags <b id="flags">0 / 4</b></p>
+    <p id="msg" aria-live="polite">Follow the red flags.</p>
+  </div>
+  <p id="help">WASD or arrows to walk, Shift to run, Space to jump, drag to look, scroll to zoom, T time, R weather, M mute, 1-6 powers</p>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="script.js"></script>
+  <script src="atmosphere.js"></script>
+  <script src="power.js"></script>
+  <script src="mountain.js"></script>
+</body>
+</html>
